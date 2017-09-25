@@ -12,3 +12,7 @@ http://blog.csdn.net/YAOJINGKAO/article/details/53041165
 grpc:
 www.cnblogs.com/dongc/p/6876362.html
 
+
+zlib:
+https://stackoverflow.com/questions/29505121/cmake-zlib-build-on-windows
+
