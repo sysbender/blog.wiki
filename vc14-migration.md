@@ -31,3 +31,6 @@ http://www.ece.lsu.edu/xinli/OpenGL/glut-3.7.6-src.zip
 glut src: 
 https://pan.baidu.com/share/link?uk=1765668691&shareid=825598328
 
+https://github.com/JingweiWang/StudyOpenGL
+
+
