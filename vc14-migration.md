@@ -17,6 +17,14 @@ zlib:
 https://stackoverflow.com/questions/29505121/cmake-zlib-build-on-windows
 
 
+
+
+
 http://www.cnblogs.com/sanghg/p/5487509.html
 
+
+
+
+glut win32 source:
+http://www.ece.lsu.edu/xinli/OpenGL/glut-3.7.6-src.zip
 
